@@ -150,6 +150,36 @@ Tech stack and infrastructure included:
 &nbsp;
 
 
+<h4 align="left">AI Dispatcher Email Bot (FourKites)</h4>
+<img src="https://github.com/user-attachments/assets/8fa2a8bd-719b-4ea2-82fd-97a6345cebbf" alt="Dispatch Bot" width="400"/>
+
+<h5 align="left">
+Link: https://github.com/artomatiq/fourkites-driver-dispatcher
+<br /><br />
+An admin forwards a load email, and the bot handles the rest without anyone leaving Gmail. SES and S3 capture the message, SQS queues it for durable processing, and an EC2 worker uses Amazon Bedrock (DeepSeek V3.2) to extract the load ID and driver from the unstructured email text. It then calls the FourKites Assignment Update API to assign the driver's phone as the tracking asset and replies with the result.
+<br /><br />
+● EC2 on purpose instead of Lambda: FourKites allowlists one static IP, so the worker sends traffic from an Elastic IP without needing a NAT gateway<br />
+● Idempotent processing, SQS dead-letter retries, least-privilege IAM, and driver details kept in SSM instead of in code<br />
+● Infrastructure in Terraform
+<br /><br />
+Tech: Amazon Bedrock · Python · EC2 · SES · S3 · SQS · SSM · Terraform
+</h5>
+
+&nbsp;
+
+
+<h4 align="left">Freight Tender &amp; Bidding Email Bots (e2open)</h4>
+<h5 align="left">
+Links: https://github.com/artomatiq/e2open-tender-accepter · https://github.com/artomatiq/e2open-freight-bidder
+<br /><br />
+Two sibling bots for a carrier TMS portal. A dispatcher forwards a tender or spot-market load email. A Lambda checks the sender, uses an LLM on Bedrock to confirm it's a real tender and extract the shipment ID, then logs in to e2open and accepts the tender or places the bid. A person still decides; the bot does the clicking and emails back the result.
+<br /><br />
+Tech: Python · AWS Lambda · SES · S3 · Amazon Bedrock · AWS SAM · pytest
+</h5>
+
+&nbsp;
+
+
 <h4 align="left">courier-website</h4>
 <h5 align="left">Built a business website from the ground up using React, ensuring a fully responsive design optimized for seamless user experience across mobile, tablet, and desktop devices. Integrated the EmailJS API to automate email notifications, streamlining client communications. Leveraged the Google Maps API to implement address autocomplete, and built a dynamic quote request form, enabling clients and admins to agree on delivery costs with ease and convenience. Additionally, implemented dynamic scheduling validation using the SweetAlert library to prevent booking conflicts, ensuring smooth operations. To elevate the user experience, incorporated CSS animations that added visual appeal and interactivity, creating a modern and engaging interface.</h5>
 
