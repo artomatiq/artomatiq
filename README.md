@@ -1,13 +1,14 @@
-<h4 align="left">Drawing from a unique array of knowledge, skills, and experience — a Bachelor's degree in Neuroscience from UCLA, an AWS Machine Learning (Specialty) certification, an AWS Solutions Architect (Associate) certification, an AWS AI Practitioner certification, and a full-stack web development certificate — I build applied AI and cloud systems that solve real operational problems.</h4>
+<h4 align="left"><b>Software engineer building applied AI and AWS serverless systems.</b></h4>
 &nbsp;
 
-<h4 align="left">Solving real-world problems, staying at the forefront of emerging technologies, and building a robust network are at the forefront of my career priorities.</h4>
+<h4 align="left">I came to software from operations. I ran dispatch for a trucking company, saw which work was still done on paper, and then automated it. I built an OCR pipeline that reads drivers' handwritten tickets and turns them into invoices, and an LLM email bot that assigns loads through the FourKites API. Both ran on AWS for a live business.</h4>
 &nbsp;
 
-<h4 align="left">Don't forget to try my Twitter vs X inspired vanilla JS Flappy Bird game clone!</h4>
+<h4 align="left">Now a Web Developer at Charlotte-Mecklenburg Schools, leading the public web presence for one of the largest school districts in the U.S.</h4>
 &nbsp;
 
-<h4 align="left">Feel free to check out my highlighted projects and don't hesitate to reach out!</h4>
+<h4 align="left">🧠 B.S. Neuroscience, UCLA · Full-stack certificate, BloomTech<br/>
+☁️ AWS Certified: Machine Learning – Specialty · Solutions Architect – Associate · AI Practitioner</h4>
 <br/>
 <br/>
 
